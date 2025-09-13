@@ -1,0 +1,148 @@
+# Routing Dasar
+GET http://localhost:3000/books
+
+###
+
+# Nested Routing
+GET  http://localhost:3000/books/popular
+
+###
+
+# HTTP Request
+POST http://localhost:3000/books
+Content-Type: application/json
+
+{
+  "title": "Clean Code",
+  "author": "Robert C. Martin"
+}
+
+###
+
+# HTTP Request (Param)
+GET http://localhost:3000/books/2
+
+###
+
+# HTTP Request (Query)
+GET http://localhost:3000/books/search?title=Clean Code
+
+###
+
+# HTTP Response (Custom Http Code)
+GET http://localhost:3000/custom-http-code
+
+###
+
+# HTTP Response (Redirect)
+GET http://localhost:3000/redirect
+
+###
+
+# HTTP Response (Conditional Redirect)
+GET http://localhost:3000/redirect?redirect_to=/books/popular
+
+###
+
+# HTTP Response Object
+GET http://localhost:3000/get-with-res
+
+###
+
+# Get Cookie
+GET http://localhost:3000/books/get-cookie
+
+###
+
+# Set Cookie
+GET http://localhost:3000/books/set-cookie
+
+###
+
+# Guards
+GET http://localhost:3000/books/admin
+x-role: admin
+
+###
+
+GET http://localhost:3000/admin
+x-role: admin
+
+###
+
+# Lowecase Pipe
+GET http://localhost:3000/books/search?title=Clean Code&author=Robert C. Martin
+
+###
+
+# Zod Validation Pipe
+POST http://localhost:3000/books
+Content-Type: application/json
+
+{
+  "title": "Clean Code",
+  "author": "Robert C. Martin",
+  "price": 100000
+}
+
+###
+
+# Standard Exception
+
+GET http://localhost:3000/standard-exception
+
+###
+
+# Custom HTTP Exception
+
+GET http://localhost:3000/custom-http-exception
+
+###
+
+# Zod Validation Filter
+POST http://localhost:3000/books
+Content-Type: application/json
+
+{
+  "title": "Clean Code",
+  "price": "Mahal"
+}
+
+###
+
+# Get Profile
+GET http://localhost:3000/profile
+x-username: Nest
+x-role: user
+
+###
+
+# Reflector dan Metadata
+GET http://localhost:3000/admin
+x-username: Nest
+x-role: super-admin
+
+###
+
+# Env Variable
+GET http://localhost:8000/connection
+
+###
+
+# Global Module
+GET http://localhost:8000/books/connection
+
+###
+
+# Custom Providers
+GET http://localhost:8000/books
+
+###
+
+# Custom Providers (useValue)
+GET http://localhost:8000/api-url
+
+###
+
+# ModuleRef
+GET http://localhost:8000/notification/send?message=Hello&type=sms
