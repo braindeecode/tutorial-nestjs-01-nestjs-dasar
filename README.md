@@ -42,6 +42,6 @@ Selamat datang di repositori source code playlist/modul **Tutorial NestJS Dasar 
 
 Setelah menyelesaikan playlist ini, kamu siap untuk melanjutkan ke materi berikutnya!
 
-| Selanjutnya                                                                                                                                                       |
-| :---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [➡️ Lanjut ke Playlist 02: Proyek Implementasi NestJS Dasar (Repository Berikutnya)](https://github.com/USER/tutorial-nestjs-02-proyek-implementasi-nestjs-dasar) |
+| Selanjutnya                                                                                                                               |
+| :---------------------------------------------------------------------------------------------------------------------------------------- |
+| [➡️ Lanjut ke Playlist 02: Proyek Implementasi NestJS Dasar](https://github.com/USER/tutorial-nestjs-02-proyek-implementasi-nestjs-dasar) |
